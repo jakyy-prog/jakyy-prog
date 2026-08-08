@@ -5,10 +5,8 @@ Undergraduate Informatics Engineering student, still learning and enjoy tinkerin
 ## About me
 
 - Undergraduate Informatics Engineering
-- Currently focused on web development & Discord bots
-- Enjoy playing Game
-- Sometimes tinker with a Minecraft SMP server with friends
-
+- Tech Enthusiast
+  
 ## Tech I use
 
 - JavaScript / Node.js
