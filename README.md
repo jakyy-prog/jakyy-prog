@@ -1,4 +1,4 @@
-# Hi, I'm Vio Zaki 👋
+# Hi, I'm Vio Zaki 
 
 Undergraduate Informatics Engineering student, still learning and enjoy tinkering with small projects.
 
